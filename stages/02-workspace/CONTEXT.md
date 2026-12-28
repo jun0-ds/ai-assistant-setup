@@ -10,7 +10,7 @@
 
 ## 진행
 
-1. 업무·개인 파일을 둘 작업공간 위치를 정합니다. 처음 만들 때 기본 위치는 C 드라이브 바로 아래의 `C:\AgentWorkspace`입니다. 문서 폴더는 OneDrive 동기화나 한글·공백 경로가 섞이기 쉬워서 쓰지 않습니다. 사용자가 이미 알려 준 경로나 기존 작업공간이 있으면 그대로 씁니다. 회사 PC 정책 등으로 `C:\` 바로 아래에 폴더를 만들 수 없으면 그 사실을 설명하고 사용자와 다른 위치를 정합니다.
+1. 업무·개인 파일을 둘 작업공간 위치를 정합니다. 처음 만들 때 기본 위치는 C 드라이브 바로 아래의 `C:\AgentWorkspace`입니다. 문서 폴더는 OneDrive 동기화나 한글·공백 경로가 섞이기 쉬워서 쓰지 않습니다. 사용자가 직접 말한 경로나 기존 문턱 작업공간이 있으면 그대로 씁니다. 에이전트가 실행된 현재 폴더를 작업공간으로 삼지 않으며, `C:\Windows` 아래에는 만들지 않습니다. 회사 PC 정책 등으로 `C:\` 바로 아래에 폴더를 만들 수 없으면 그 사실을 설명하고 사용자와 다른 위치를 정합니다.
 2. [문턱 v0.3.0 ZIP](https://github.com/jun0-ds/munteok/archive/refs/tags/v0.3.0.zip)을 준비 폴더의 `source/`에 받고 VERSION·setup.ps1을 읽습니다. 재귀 clone이나 SSH 키 등록은 필요 없습니다.
 3. `powershell -NoProfile -ExecutionPolicy Bypass -File <munteok-source>/setup.ps1 -WorkspaceRoot C:\AgentWorkspace`로 설치합니다. 1번에서 다른 위치를 정했다면 그 절대경로를 넣습니다. 소스와 작업공간은 분리하며, 컴퓨터 전체의 실행 정책은 바꾸지 않습니다.
 4. root AGENTS·CLAUDE adapter·CONTEXT, `.munteok`, 업무·개인·보관 폴더가 생겼는지 확인합니다. 기존 파일은 초기화하지 않습니다. 관리되지 않는 CLAUDE 파일과 충돌하면 자동으로 옮기지 말고 기존 지침부터 확인합니다.
